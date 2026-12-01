@@ -123,19 +123,19 @@ Add your screenshots to a folder named `images` in the GitHub repository.
 
 Shows the employee details, attendance, and salary components before completing the calculations.
 
-![Initial Salary Sheet](images/initial-salary-sheet.png)
+Screenshot 2026-12-01 140207.png
 
 ### 2. Completed Monthly Salary Sheet
 
 Shows the calculated earnings, deductions, and final net salary.
 
-![Completed Salary Sheet](images/completed-salary-sheet.png)
+![Completed Salary Sheet](Screenshot 2026-12-01 140207.png)
 
 ### 3. Excel Formula Implementation
 
 Shows the use of Excel formulas to calculate paid gross salary based on employee attendance.
 
-![Excel Formula Implementation](images/excel-formula.png)
+![Excel Formula Implementation](images/Screenshot 2026-12-01 140207.png)
 
 ## 📚 Key Learnings
 
