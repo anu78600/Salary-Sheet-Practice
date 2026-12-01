@@ -115,28 +115,6 @@ For this practice sheet, ESI is calculated at 0.75% for eligible employees with 
 - PF and ESI deduction calculations
 - Data organization and formatting
 
-## 📷 Project Screenshots
-
-Add your screenshots to a folder named `images` in the GitHub repository.
-
-### 1. Initial Salary Sheet
-
-Shows the employee details, attendance, and salary components before completing the calculations.
-
-Screenshot 2026-12-01 140207.png
-
-### 2. Completed Monthly Salary Sheet
-
-Shows the calculated earnings, deductions, and final net salary.
-
-![Completed Salary Sheet](Screenshot 2026-12-01 140207.png)
-
-### 3. Excel Formula Implementation
-
-Shows the use of Excel formulas to calculate paid gross salary based on employee attendance.
-
-![Excel Formula Implementation](images/Screenshot 2026-12-01 140207.png)
-
 ## 📚 Key Learnings
 
 Through this exercise, I practised and revised:
